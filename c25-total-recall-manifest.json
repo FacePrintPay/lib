@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/lib",
+  "stack": [
+    ".log(14)",
+    ".md(7)",
+    ".json(6)",
+    ".rst(6)"
+  ],
+  "what_it_does": "AI-Metaverse, the choice of languages and frameworks is crucial.",
+  "file_count": 66,
+  "gh_pages_url": "https://faceprintpay.github.io/lib/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/assets__js__lib__chatbot__LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/assets__js__lib__dom.js__LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/ai-web-extensions/assets/js/lib/chatbot/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/ai-web-extensions/assets/js/lib/dom.js/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/brewery/Library/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/brewery/Library/Homebrew/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/brewery/docs/C++-Standard-Libraries.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/ai-web-extensions/assets/js/lib/chatbot/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/ai-web-extensions/assets/js/lib/dom.js/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/flutter/dev/benchmarks/test_apps/stocks/lib/i18n/regenerate.md"
+  ],
+  "synced_at": "2026-12-21T21:24:10.651460"
+}
